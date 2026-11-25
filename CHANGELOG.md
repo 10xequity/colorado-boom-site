@@ -10,6 +10,15 @@ reconstruct later.
 
 ---
 
+## v2.55 — 2026-11-25 · FAQ chat on every page
+assets/js/chat.js (new), assets/css/styles.css, the 14 nav pages, legal.html, 404.html (stylesheet version only)
+
+- "Questions?" button opens a chat that answers ~45 FAQs from site content. Owner wants fewer repeat emails.
+- Open roster spots and breaks are read live from each page's banner/ticker, so the chat never drifts from them.
+- Anything it can't answer points to admin@coloradoboom.com with the question prefilled. Unanswered questions log to a Google Form once LOG_URL/LOG_FIELD in chat.js are filled in (off until then).
+- Public info only: no phone, no personal staff emails, no player names. Privacy policy notes the logging.
+- To add an answer: add an entry to the FAQ list at the top of chat.js and bump its ?v= on every page.
+
 ## v2.54 — 2026-11-19
 
 Bing flagged short meta descriptions and a 73-character title. Lengthened five descriptions (boys club, parent resources, programs, RYL teams, tryouts) to 100–160 characters using facts already on each page, and shortened the club page title so it no longer truncates in results.
