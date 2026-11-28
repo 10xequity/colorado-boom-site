@@ -58,7 +58,7 @@ original.
 | `.nojekyll` | Tells GitHub Pages to serve files as-is. **Keep this dotfile.** |
 
 Reference docs: `CHANGELOG.md`, `EDITING_GUIDE.md`, `DEPLOY_GITHUB.md`, `IMAGES.md`,
-`UNIFORMS_REFERENCE.md`.
+uniform price list: private repo `10xequity/colorado-boom-hq`, `docs/colorado-boom-site/`.
 
 ---
 
