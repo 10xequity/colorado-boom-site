@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <script>document.documentElement.className+=' js';</script>
-  <!-- BUILD v2.56 · 2026-11-29 · Build history lives in CHANGELOG.md. -->
+  <!-- BUILD v2.57 · 2026-11-29 · Build history lives in CHANGELOG.md. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Colorado Boom Volleyball Club: youth volleyball training in Aurora, Colorado. 13-court facility, RMR & USAV sanctioned. Girls 10U-18U, Boys 13U-18U. Join through a private evaluation, by appointment.">
@@ -255,7 +255,6 @@
     <div class="rb-track">
       <ul class="rb-list">
           <li data-show-until="2026-11-13"><span class="rb-hl">Practice Cancelled Fri, Nov 13</span> Practice resumes Monday, Nov 16</li>
-          <li data-show-until="2026-11-29"><span class="rb-hl">Thanksgiving Break</span> No practice Fri, Nov 20 &ndash; Sun, Nov 29</li>
           <li data-show-until="2026-12-28"><span class="rb-hl">Christmas Break</span> No practice Sat, Dec 19 &ndash; Mon, Dec 28</li>
           <li data-show-until="2026-12-30"><span class="rb-hl">Playing Jan 3?</span> Practice Tue &amp; Wed, Dec 29&ndash;30 &middot; 5:15&ndash;7 PM &middot; <a href="teams.html">Check your team&rsquo;s schedule</a></li>
           <li data-show-until="2027-01-03"><span class="rb-hl">New Year&rsquo;s Break</span> No practice Thu, Dec 31 &ndash; Sun, Jan 3</li>
@@ -264,7 +263,6 @@
       </ul>
       <ul class="rb-list" aria-hidden="true">
           <li data-show-until="2026-11-13"><span class="rb-hl">Practice Cancelled Fri, Nov 13</span> Practice resumes Monday, Nov 16</li>
-          <li data-show-until="2026-11-29"><span class="rb-hl">Thanksgiving Break</span> No practice Fri, Nov 20 &ndash; Sun, Nov 29</li>
           <li data-show-until="2026-12-28"><span class="rb-hl">Christmas Break</span> No practice Sat, Dec 19 &ndash; Mon, Dec 28</li>
           <li data-show-until="2026-12-30"><span class="rb-hl">Playing Jan 3?</span> Practice Tue &amp; Wed, Dec 29&ndash;30 &middot; 5:15&ndash;7 PM &middot; <a href="teams.html" tabindex="-1">Check your team&rsquo;s schedule</a></li>
           <li data-show-until="2027-01-03"><span class="rb-hl">New Year&rsquo;s Break</span> No practice Thu, Dec 31 &ndash; Sun, Jan 3</li>
@@ -561,8 +559,7 @@
         <table class="popup-sched">
           <caption>Holiday Breaks &middot; No Practice</caption>
           <tbody>
-            <tr data-show-until="2026-11-29"><td>Thanksgiving Break</td><td>Nov 20&ndash;29</td></tr>
-            <tr data-show-until="2026-12-18"><td>COBO Holiday Party<br>Fri, Dec 18 &middot; 5 PM</td><td>All Teams</td></tr>
+            <tr data-show-until="2026-12-11"><td>Practice &amp; Holiday Party<br>Fri, Dec 11 &middot; 5:15&ndash;8 PM</td><td>All Teams</td></tr>
             <tr data-show-until="2026-12-28"><td>Christmas Break</td><td>Dec 19&ndash;28</td></tr>
             <tr data-show-until="2027-01-03"><td>New Year&rsquo;s Break</td><td>Dec 31&ndash;Jan 3</td></tr>
             <tr data-show-until="2027-01-15"><td>Picture Day &amp; Team Bonding<br>Fri, Jan 15 &middot; 5:15 PM</td><td>All Teams</td></tr>
@@ -589,7 +586,6 @@
   (function(){
     var overlay=document.getElementById('tryout-popup');
     if(!overlay)return;
-    var KEY='cobo-popup-v247';
     var lastFocus=null;
     function focusables(){return overlay.querySelectorAll('a[href],button:not([disabled])');}
     function open(){
@@ -599,7 +595,6 @@
       document.body.classList.add('popup-lock');
       focusables()[0].focus();
       document.addEventListener('keydown',onKey);
-      try{sessionStorage.setItem(KEY,'1');}catch(e){}
     }
     function close(){
       overlay.classList.remove('open');
@@ -617,12 +612,12 @@
     }
     overlay.querySelector('.popup-close').addEventListener('click',close);
     overlay.addEventListener('click',function(e){if(e.target===overlay)close();});
-    var seen=null; try{seen=sessionStorage.getItem(KEY);}catch(e){}
-    if(!seen) setTimeout(open,600);
+    // v2.57: opens on every page load (owner: people closed it, refreshed, and never saw it again)
+    setTimeout(open,600);
   })();
   </script>
 
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/chat.js?v=2.56" defer></script>
+  <script src="assets/js/chat.js?v=2.57" defer></script>
 </body>
 </html>

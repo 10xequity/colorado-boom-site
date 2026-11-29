@@ -85,7 +85,7 @@
     {t:'Club calendar',k:['calendar','events','upcoming','whats happening','what is happening','dates'],
      a:'Open gyms, training and events are on the live <a href="schedule.html">Club Calendar</a>. Members manage bookings in the <a href="https://colorado-boom.gymdesk.com/login" target="_blank" rel="noopener">Club Login</a>.'},
     {t:'Holiday party',k:['party','holiday party','celebration','christmas party','cobo'],
-     a:'<ul><li data-show-until="2026-12-18">COBO Holiday Party: <b>Fri, Dec 18 at 5 PM</b>, all teams.</li></ul>Other events are on the <a href="schedule.html">Club Calendar</a>.'},
+     a:'<ul><li data-show-until="2026-12-11">Practice &amp; Holiday Party: <b>Fri, Dec 11, 5:15&ndash;8 PM</b>, all teams.</li></ul>Other events are on the <a href="schedule.html">Club Calendar</a>.'},
     {t:'Picture day',k:['picture','pictures','photo','photos','team photo','picture day'],
      a:'<ul><li data-show-until="2027-01-15">Picture Day &amp; Team Bonding: <b>Fri, Jan 15 at 5:15 PM</b>, all teams.</li></ul>Watch the <a href="schedule.html">Club Calendar</a> for updates.'},
     {t:'Club login',k:['login','log in','account','~password','gymdesk','booking','bookings','my account'],

@@ -10,6 +10,13 @@ reconstruct later.
 
 ---
 
+## v2.57 — 2026-11-29 · Popup every visit, Thanksgiving off, party moved
+The 14 nav pages, legal.html, 404.html (stamp only), assets/js/chat.js
+
+- Homepage popup now opens on every page load. Per owner: families closed it, refreshed, and never saw it again (it used to show once per browser session).
+- Thanksgiving Break removed from the ticker on every page and from the popup (break is over).
+- Holiday party moved per owner: now "Practice & Holiday Party", Fri Dec 11, 5:15–8 PM, all teams (was Dec 18, 5 PM). Popup row and chat bot answer updated; both auto-hide Dec 12. chat.js ?v bumped to 2.57.
+
 ## v2.56 — 2026-11-29 · Recruiting needs refresh
 The 14 nav pages, legal.html, 404.html (stamp only), assets/js/chat.js
 
