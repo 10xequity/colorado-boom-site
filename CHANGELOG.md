@@ -10,6 +10,12 @@ reconstruct later.
 
 ---
 
+## v2.56 — 2026-11-29 · Recruiting needs refresh
+The 14 nav pages, legal.html, 404.html (stamp only), assets/js/chat.js
+
+- Per owner: open spots are now 12s any position (2–3 players), 15 Colorado middle, 16 Colorado pin & setter (2 players). 14s and 17s dropped; those rosters are treated as filled.
+- Updated the recruiting banner on every page, the homepage popup "Open Spots" line, the schedule page note, and the chat bot fallback answer (the bot normally reads the banner live). chat.js ?v bumped to 2.56 so Cloudflare serves the new file.
+
 ## v2.55 — 2026-11-25 · FAQ chat on every page
 assets/js/chat.js (new), assets/css/styles.css, the 14 nav pages, legal.html, 404.html (stylesheet version only)
 

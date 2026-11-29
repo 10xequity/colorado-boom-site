@@ -137,7 +137,7 @@
       var a=document.querySelector('.announcement');
       var txt=(a?a.textContent:'').split('Now Recruiting:')[1]||'';
       txt=txt.split(/Join through/)[0].replace(/\s+/g,' ').replace(/\s*•\s*/g,' · ').trim();
-      return txt?esc(txt):'12s any position · 14s libero, setter &amp; middle · 15s middle · 17s middle';
+      return txt?esc(txt):'12s any position (2&ndash;3) · 15 Colorado middle · 16 Colorado pin &amp; setter';
     }
     var items=[].slice.call(document.querySelectorAll('.rb-list:not([aria-hidden]) li')).filter(function(li){
       var d=li.getAttribute('data-show-until'); return !(d&&t>d);
