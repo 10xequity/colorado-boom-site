@@ -10,6 +10,12 @@ reconstruct later.
 
 ---
 
+## v2.59 — 2026-12-03 · Denver-metro targeting; Wednesday removed
+All nav pages (meta + stamp), programs.html
+
+- Owner rule: target the Denver metro and Colorado, not Aurora. Titles now read "Denver, Colorado"; descriptions lead with Denver metro / Colorado; Aurora stays only as the address (Boomtown Fieldhouse, Aurora, CO) and in geo tags.
+- programs.html Group & Advanced classes: "Tues / Wed / Thurs" -> "Tues / Thurs". Owner confirmed Wednesday Advanced does not run.
+
 ## v2.58 — 2026-12-03 · SEO pass: local-intent titles, expired items removed
 index.html, programs.html, tryouts.html (titles/meta); all nav pages (stale markup + stamp)
 
