@@ -1,11 +1,11 @@
-/* Colorado Boom FAQ chat (v2.55).
+/* Colorado Boom FAQ chat (v2.55; answers updated v2.64).
    HOW TO ADD AN ANSWER: copy any entry in FAQ below, change t (topic), k (words or
    phrases people type, lowercase) and a (the answer, HTML). Matching scores each
    entry by the words it shares with the question; the best match wins. Anything
    that matches nothing gets the "email admin" reply with the question prefilled.
    Dated lines: wrap them in <li data-show-until="YYYY-MM-DD"> and they retire on
    their own the day after (Denver time), same rule as the rest of the site.
-   Public info only: no personal emails or phone numbers, no player names or ages. */
+   Public info only: no personal emails or phone numbers (the club line is fine), no player names or ages. */
 (function(){
   var EMAIL='admin@coloradoboom.com';
   // Unanswered-question log. Empty = off. To turn on: a Google Form with one
@@ -18,6 +18,12 @@
      a:'Hi! Ask me about tryouts, fees, practice times, holiday breaks, the Team Store, camps or training. If I don&rsquo;t know, I&rsquo;ll point you to the right email.'},
     {t:'Thanks',k:['thanks','thank you','thx','appreciate','awesome','great','perfect'],
      a:'You&rsquo;re welcome! Anything else, just ask.'},
+    {t:'Ages we serve',k:['what ages','ages do you','age range','how old','too young','too old','who can join','who can play','ages'],
+     a:'Girls club teams: <b>10U&ndash;18U</b>. Boys ages <b>13&ndash;17</b> train in the same sessions as the girls, same days and times. Younger players start in Littles (ages 6&ndash;9) and youth training (ages 10&ndash;14). <a href="parent-resources.html#new-families">New Family FAQ</a>'},
+    {t:'First week free',k:['free','first week','free week','trial','try it','try out a class','free trial'],
+     a:'Yes. Youth training includes a <b>free first week</b>, so your athlete can try it before you pay. <a href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener">Try a Free Week</a>'},
+    {t:'MYSPARK',k:['myspark','my spark','spark','denver spark','voucher','scholarship card'],
+     a:'Yes. <b>MYSPARK is accepted</b> for youth training. <a href="programs.html#dev-training">Youth training</a>'},
     {t:'Tryouts',k:['tryout','try out','tryouts','evaluation','evaluate','join the club','join a team','make the team','sign up for club','how do i join','new player'],
      a:'The 2026&ndash;27 season is under way. Remaining roster spots are filled by <b>private evaluation</b>: email '+M+' for an appointment. All skill levels are welcome.<br>2027&ndash;28 tryouts will be announced in <b>April 2027</b>. <a href="tryouts.html">Tryouts &amp; Open Gyms</a>'},
     {t:'Open roster spots',k:['open spot','roster spot','open roster','recruiting','openings','spots available','need players','looking for players','which teams','positions open'],
@@ -45,7 +51,7 @@
     {t:'Girls club',k:['girls','girl','daughter','girls club','girls season'],
      a:'Girls club runs <b>10U&ndash;18U</b>, November through June. <a href="girls-club.html">Girls Club</a> has the season tournament schedule.'},
     {t:'Boys club',k:['boys','boy','son','boys club','boys season','boys fees'],
-     a:'Boys club runs <b>13U&ndash;18U</b>, September through February, with an optional June extension for national-championship teams. For boys team levels and fees, email '+M+'. <a href="boys-club.html">Boys Club</a>'},
+     a:'This season, boys ages <b>13&ndash;17</b> train in the same sessions as the girls, same days and times (Tue/Thu youth training). Club teams are girls 10U&ndash;18U. <a href="programs.html#dev-training">Youth training</a> &middot; <a href="boys-club.html">Boys Club</a> (season info)'},
     {t:'RYL youth league',k:['ryl','youth league','rocky mountain youth league','fall league'],
      a:'RYL is the RMR&rsquo;s fall league (Sept&ndash;Oct, Sundays) for 14U and under. It&rsquo;s <b>included</b> for rostered 14U-and-under club players; the RYL-only season is $500. <a href="programs.html#ryl">RYL details</a> &middot; <a href="ryl-teams.html">RYL Teams</a>'},
     {t:'Team Store',k:['store','team store','club store','spirit wear','gear','merch','merchandise','shirt','shirts','hat','hoodie','apparel','buy','shop'],
@@ -53,9 +59,9 @@
     {t:'Uniforms',k:['uniform','uniforms','jersey','jerseys','adidas','replacement','sizing','size','fitting','access code','warmup','warm-ups'],
      a:'The Adidas uniform package (both jerseys, shorts, warm-ups) is <b>included</b> in club fees. For a replacement or extra piece, order from the <a href="https://bsnteamsports.com/shop/2026Boom" target="_blank" rel="noopener">Adidas uniform store</a>, access code <b>2026Boom</b>. New players: email '+M+' to schedule a uniform fitting.'},
     {t:'Camps',k:['camp','camps','clinic','clinics','winter camp','summer camp','break camp','day camp'],
-     a:'Full-day camps at Boomtown Fieldhouse, ages 8&ndash;16, grouped by age and skill:<ul><li data-show-until="2026-11-25">Fall Break: Nov 23&ndash;25</li><li data-show-until="2026-12-23">Winter Session 1: Dec 21&ndash;23</li><li data-show-until="2026-12-30">Winter Session 2: Dec 28&ndash;30</li><li data-show-until="2027-07-22">Summer: Jun 14&ndash;17, Jul 5&ndash;8, Jul 19&ndash;22, 2027 (email to register)</li></ul>Break camps: $240 for 3 days, $120 half days. <a href="programs.html#camps">Camp details &amp; registration</a>'},
+     a:'Full-day camps at Boomtown Fieldhouse, ages 8&ndash;16, grouped by age and skill:<ul><li data-show-until="2026-12-23">Winter Session 1: Dec 21&ndash;23</li><li data-show-until="2026-12-30">Winter Session 2: Dec 28&ndash;30</li><li data-show-until="2027-07-22">Summer: Jun 14&ndash;17, Jul 5&ndash;8, Jul 19&ndash;22, 2027 (email to register)</li></ul>Break camps: $240 for 3 days, $120 half days. <a href="programs.html#camps">Camp details &amp; registration</a>'},
     {t:'Youth training & Littles',k:['training','skills','skills training','youth','little','littles','little spikers','developmental','beginner','beginners','young','kids','6 year','7 year','8 year','membership','never played','first time','new to volleyball','myspark'],
-     a:'One <b>Skills Training Membership</b> covers every Tue/Thu session:<ul><li>Littles, ages 6&ndash;9: 5:00&ndash;6:30 PM</li><li>Developmental, ages 8&ndash;16: 5:00&ndash;6:30 PM</li><li>Advanced Skills 14+ and Advanced Club Training: 5:00&ndash;7:00 PM</li></ul>$295/month (2x a week) or $150/month (1x a week, and the club-member rate). First week free; cancel anytime; MYSPARK accepted. <a href="programs.html#dev-training">Programs</a>'},
+     a:'One <b>Skills Training Membership</b> covers every Tue/Thu session:<ul><li>Littles, ages 6&ndash;9: 5:00&ndash;6:30 PM</li><li>Developmental, ages 8&ndash;16: 5:00&ndash;6:30 PM</li><li>Advanced Skills 14+ and Advanced Club Training: 5:00&ndash;7:00 PM</li><li>Wednesday Advanced Mechanics: club girls only</li></ul>Boys ages 13&ndash;17 train in the same sessions as the girls. $295/month (2x a week) or $150/month (1x a week, and the club-member rate). First week free; cancel anytime; MYSPARK accepted. <a href="programs.html#dev-training">Programs</a>'},
     {t:'Open gym',k:['open gym','open gyms','drop in','drop-in','pickup','walk in'],
      a:'Open gym is for <b>boys and girls ages 10+, any club</b>: $20 per session, training and play (not a tryout). Dates are on the <a href="schedule.html">Club Calendar</a>. Register ahead or just walk in. <a href="https://forms.gle/5wyRdqmmUxUdhkK4A" target="_blank" rel="noopener">Register for open gym</a>'},
     {t:'Private lessons',k:['private','lesson','lessons','one on one','1 on 1','1-on-1','group training','personal coach'],
@@ -67,7 +73,7 @@
     {t:'Location',k:['where','location','address','directions','located','facility','gym','fieldhouse','boomtown','parking','aurora','map'],
      a:'All practices are at <b>Boomtown Fieldhouse</b>, 14200 E Alameda Ave, Aurora, CO 80012 (15 volleyball courts). <a href="https://www.google.com/maps/search/?api=1&amp;query=14200+E+Alameda+Ave+Aurora+CO+80012" target="_blank" rel="noopener">Get directions</a>'},
     {t:'Contact',k:['contact','email','phone','call','talk to','reach','question for','speak','someone','human','person','director'],
-     a:'Email is the fastest way to reach the club: '+M+'. You can also find us on Instagram, <a href="https://www.instagram.com/coboomvb" target="_blank" rel="noopener">@coboomvb</a>.'},
+     a:'Email is the fastest way to reach the club: '+M+'. Club phone: <a href="tel:+17207730069">(720) 773-0069</a>. You can also find us on Instagram, <a href="https://www.instagram.com/coboomvb" target="_blank" rel="noopener">@coboomvb</a>.'},
     {t:'RMR / USAV membership',k:['membership','usav','usa volleyball','rmr','rocky mountain region','sportsengine','register with rmr','tryout membership'],
      a:'Every player needs a <b>USA Volleyball / RMR membership</b>, bought through the RMR. New players can start with the $20 tryout/RYL membership ($15 applies toward the full one). Memberships run Sept 1 to Aug 31. <a href="https://www.rmrvolleyball.org/page/show/6822049-membership" target="_blank" rel="noopener">RMR membership</a>'},
     {t:'Offers (OCS)',k:['offer','offers','ocs','portal','commit','commitment','accept','accepted'],

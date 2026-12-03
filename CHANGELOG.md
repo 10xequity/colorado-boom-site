@@ -10,6 +10,13 @@ reconstruct later.
 
 ---
 
+## v2.64 — 2026-12-03 · New Family FAQ live; chat answers synced
+parent-resources.html, assets/js/chat.js, all pages (chat.js cache-bust + stamp)
+
+- New Family FAQ (owner approved the preview): 7 questions (ages, cost, location, first week free, MYSPARK, joining, what to bring) on Parent Resources, on the black (bg-dark) section style, plus FAQPage schema.
+- FAQ chat: new answers for ages we serve, first week free, MYSPARK. Fixed to match the site: boys answer now says boys 13-17 train with the girls (was "boys club 13U-18U"); youth training lists Wednesday Advanced Mechanics as club girls only; expired Fall Break camp line removed; contact answer gives the club phone (720) 773-0069.
+- chat.js link version bumped to ?v=2.64 so browsers load the new answers (v2.60's court-count fix was hidden behind the old cache).
+
 ## v2.63 — 2026-12-03 · Wednesday is club girls only
 programs.html
 
