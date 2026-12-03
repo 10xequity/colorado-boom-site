@@ -10,6 +10,11 @@ reconstruct later.
 
 ---
 
+## v2.63 — 2026-12-03 · Wednesday is club girls only
+programs.html
+
+- Owner: Group & Advanced classes (non-club) run Tue/Thu 5-7 PM; the Wednesday session is Advanced Mechanics for club girls only. Callout now says exactly that.
+
 ## v2.62 — 2026-12-03 · Wednesday restored; boys train with girls
 programs.html, index.html, club.html, llms.txt
 
