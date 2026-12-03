@@ -10,6 +10,13 @@ reconstruct later.
 
 ---
 
+## v2.65 — 2026-12-03 · Programs split into topic pages
+programs.html (now a hub), new youth-volleyball-training.html, volleyball-camps.html, fees-schedule.html; links on all pages, chat.js, llms.txt, sitemap.xml
+
+- Owner approved the preview. Programs is now a short hub with 4 boxes: Club Tryouts (existing tryouts.html), Youth Training, Camps & Clinics, Fees & Schedule.
+- Why: one page per search topic ranks better than one page for everything. Text and prices were moved unchanged; Fees & Schedule collects the existing days/times/prices into two tables.
+- Old programs.html#section links were repointed to the new pages.
+
 ## v2.64 — 2026-12-03 · New Family FAQ live; chat answers synced
 parent-resources.html, assets/js/chat.js, all pages (chat.js cache-bust + stamp)
 
