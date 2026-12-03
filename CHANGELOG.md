@@ -10,6 +10,11 @@ reconstruct later.
 
 ---
 
+## v2.61 — 2026-12-03 · Phone number
+index.html, llms.txt
+
+- Club phone is (720) 773-0069 (owner 2026-12-03); was 773-0067 in home contact text, tel: link, schema and llms.txt. Only index.html changed, so only its build stamp moved.
+
 ## v2.60 — 2026-12-03 · Facility facts, boys = training, clearer buttons, Denver-first copy
 All nav pages (footer line, buttons, stamp), index.html, club.html, parent-resources.html, llms.txt, assets/js/chat.js
 
