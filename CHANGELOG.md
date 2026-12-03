@@ -10,6 +10,14 @@ reconstruct later.
 
 ---
 
+## v2.60 — 2026-12-03 · Facility facts, boys = training, clearer buttons, Denver-first copy
+All nav pages (footer line, buttons, stamp), index.html, club.html, parent-resources.html, llms.txt, assets/js/chat.js
+
+- Facility (owner 2026-12-03): 15 volleyball courts, 93,000 sq ft. Was 13 courts / 96K.
+- Boys (owner): boys ages 13-17 are skills training, not club teams. Home band, home club card, club.html intro and FAQ, llms.txt updated. boys-club.html body still describes a boys club season: left for the owner (needs training days/price).
+- Buttons: same destination, same words. Winter camp links "Register for Winter Camp"; open gym "Register for Open Gym"; youth training form and Gymdesk link "Sign Up for Youth Training"; free week "Try a Free Week". Gymdesk and Google Forms both kept (owner).
+- Visible copy leads with Denver metro / Colorado; Aurora stays as the address. FieldhouseUSA Aurora -> Boomtown Fieldhouse on parent resources.
+
 ## v2.59 — 2026-12-03 · Denver-metro targeting; Wednesday removed
 All nav pages (meta + stamp), programs.html
 

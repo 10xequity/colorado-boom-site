@@ -65,7 +65,7 @@
     {t:'Outdoor & beach',k:['beach','sand','grass','outdoor','summer','doubles'],
      a:'Summer grass and sand play runs through our partner Boomtown Athletics, and the summer grass league is included with club membership. <a href="programs.html#outdoor">Outdoor programs</a>'},
     {t:'Location',k:['where','location','address','directions','located','facility','gym','fieldhouse','boomtown','parking','aurora','map'],
-     a:'All practices are at <b>Boomtown Fieldhouse</b>, 14200 E Alameda Ave, Aurora, CO 80012 (13 courts). <a href="https://www.google.com/maps/search/?api=1&amp;query=14200+E+Alameda+Ave+Aurora+CO+80012" target="_blank" rel="noopener">Get directions</a>'},
+     a:'All practices are at <b>Boomtown Fieldhouse</b>, 14200 E Alameda Ave, Aurora, CO 80012 (15 volleyball courts). <a href="https://www.google.com/maps/search/?api=1&amp;query=14200+E+Alameda+Ave+Aurora+CO+80012" target="_blank" rel="noopener">Get directions</a>'},
     {t:'Contact',k:['contact','email','phone','call','talk to','reach','question for','speak','someone','human','person','director'],
      a:'Email is the fastest way to reach the club: '+M+'. You can also find us on Instagram, <a href="https://www.instagram.com/coboomvb" target="_blank" rel="noopener">@coboomvb</a>.'},
     {t:'RMR / USAV membership',k:['membership','usav','usa volleyball','rmr','rocky mountain region','sportsengine','register with rmr','tryout membership'],
