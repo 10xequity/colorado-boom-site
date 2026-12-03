@@ -10,6 +10,12 @@ reconstruct later.
 
 ---
 
+## v2.62 — 2026-12-03 · Wednesday restored; boys train with girls
+programs.html, index.html, club.html, llms.txt
+
+- Correction (owner 2026-12-03): Advanced training does run Wednesdays. programs.html Group & Advanced restored to "Tues / Wed / Thurs" as before v2.59 (comment too). The v2.59 entry below was wrong on this point.
+- Boys 13-17 train in the same sessions as the girls, same days and times; no separate boys schedule. Said plainly wherever boys training is mentioned.
+
 ## v2.61 — 2026-12-03 · Phone number
 index.html, llms.txt
 
