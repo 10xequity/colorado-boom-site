@@ -10,6 +10,13 @@ reconstruct later.
 
 ---
 
+## v2.58 — 2026-12-03 · SEO pass: local-intent titles, expired items removed
+index.html, programs.html, tryouts.html (titles/meta); all nav pages (stale markup + stamp)
+
+- Removed markup that had already auto-hidden but was still in the page source for search engines: "Practice Cancelled Fri, Nov 13" ribbon/popup lines, Fall Break Camp (Nov 23–25) rows and flyer, Oct 11 tryout lines. Tryout sentences now state "by appointment" outright.
+- New titles aimed at local searches: Home "Youth Volleyball Club & Training in Aurora, CO", Programs "Youth Volleyball Training, Camps & Clinics in Aurora, CO", Tryouts "Club Volleyball Tryouts & Private Evaluations in Aurora, CO". Matching meta/OG descriptions; dropped "2026 tryouts" wording that read as dated.
+- Why: owner SEO update 2026-12-03. Layout, schedule conflicts (Wednesday Advanced) and facility facts left for the owner.
+
 ## v2.57 — 2026-11-29 · Popup every visit, Thanksgiving off, party moved
 The 14 nav pages, legal.html, 404.html (stamp only), assets/js/chat.js
 
