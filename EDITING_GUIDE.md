@@ -73,7 +73,7 @@ for days after every other page was updated.
 Registration forms currently in use:
 - Official tryouts — `forms.gle/2fEhY72d9GdU5Q8H7`
 - Open evaluations — `forms.gle/61d5snUgDeM5Qzuv5`
-- Open gym — `forms.gle/5wyRdqmmUxUdhkK4A` (retired from the site in v2.66; decide whether to close the form)
+- Open gym — `forms.gle/5wyRdqmmUxUdhkK4A` (retired from the site in v2.66; owner approved retiring it, close the form in Google Forms)
 
 **Never put a Google Forms `/edit` URL on the site** — that is the admin editor, and anyone
 with it can change the form. Only `forms.gle/...` links are public.

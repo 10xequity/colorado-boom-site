@@ -18,7 +18,7 @@ every page (nav + footer), tryouts.html, youth-volleyball-training.html, program
 - tryouts.html: Open Gym section and the black "Open Gym Is Still Open to All" band removed; one Advanced Training section replaces them. Old #open-gyms, #open-gym-tryouts and #advanced-skills anchors still land on it. Tryouts stay private evaluations by email.
 - youth-volleyball-training.html: PG-05 is now Advanced Training (old #open-gym anchor kept). Advanced Skills & Mechanics 14+ and Advanced Club Training times changed from Tue/Thu to Mon–Thu 5–7 PM. Wednesday club-girls-only session dropped (it is now inside Mon–Thu).
 - fees-schedule.html / schedule.html: open-gym rows and the $20/session price removed; advanced rows now Mon–Thu 5–7.
-- No Advanced Training price was invented; the existing membership prices were left as they were.
+- Advanced Training price (owner 2026-12-04): $150/month for club girls. Non-club price not given, so none is shown. Owner also confirmed: retire the Open Gym form (already unlinked), Littles/Developmental/lessons/camps/leagues stay, owner handles the GymDesk calendar.
 - chat.js: "Open gym" answer replaced by an Advanced Training answer (people who type "open gym" are told it is no longer offered). Cache-bust ?v=2.66.
 - Not changed: Littles and Developmental (Tue/Thu 5–6:30), lessons, camps, leagues. The live GymDesk calendar on schedule.html is external; check it for leftover open-gym events.
 
