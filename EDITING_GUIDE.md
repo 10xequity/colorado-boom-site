@@ -60,8 +60,8 @@ for days after every other page was updated.
 | Item | Value | Where |
 |---|---|---|
 | Email | admin@coloradoboom.com | header Contact, footer, CTAs, FAQs |
-| Open gym | Mon/Wed/Fri 5:30–7:00 PM | `[HM-08]`, `[TO-02]`, `[PG]`, `schedule.html` |
-| Group training | Tues/Thurs 5:00–6:30 PM | `[TO-02]`, `[PG]` |
+| Advanced Training (Open Gym discontinued v2.66, owner 2026-12-04) | Mon–Thu 5:00–7:00 PM | `[HM-08]`, `[TO-02]`, `[PG-05]`, `schedule.html`, `fees-schedule.html`, `chat.js`, `llms.txt` |
+| Skills training (Littles, Developmental) | Tues/Thurs 5:00–6:30 PM | `youth-volleyball-training.html`, `fees-schedule.html`, `schedule.html`, `chat.js` |
 | Open evaluations | Mon Aug 17 & Wed Aug 19, 5:30–7:00 PM (10U–14U) | `[ANN]` note (11 pages), `[TO-EVAL]`, home popup, `schedule.html` |
 | Official tryouts | Fri Aug 21 4:30–6:30 · Sat Aug 22 10:00–11:30 · Mon Aug 24 & Mon Aug 31 5:30–7:00 | `[ANN]` (all pages), `[TO-04]` table, home popup, `schedule.html` |
 | 15U–18U | Ongoing at open gym — 17s/18s need middles & pin hitters; Regional 15s/16s hitters & middles | `[RB]`, `[TO-04]`, `schedule.html` |
@@ -73,7 +73,7 @@ for days after every other page was updated.
 Registration forms currently in use:
 - Official tryouts — `forms.gle/2fEhY72d9GdU5Q8H7`
 - Open evaluations — `forms.gle/61d5snUgDeM5Qzuv5`
-- Open gym — `forms.gle/5wyRdqmmUxUdhkK4A`
+- Open gym — `forms.gle/5wyRdqmmUxUdhkK4A` (retired from the site in v2.66; decide whether to close the form)
 
 **Never put a Google Forms `/edit` URL on the site** — that is the admin editor, and anyone
 with it can change the form. Only `forms.gle/...` links are public.

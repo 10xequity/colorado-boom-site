@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- BUILD v2.65 · 2026-12-03 · Build history lives in CHANGELOG.md. -->
+  <!-- BUILD v2.66 · 2026-12-04 · Build history lives in CHANGELOG.md. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Youth volleyball training by age for Denver-metro girls and boys: Littles 6&ndash;9, developmental 8&ndash;16, advanced 14+, private lessons, open gym and leagues. Boomtown Fieldhouse, Aurora, CO.">
+  <meta name="description" content="Youth volleyball training by age for Denver-metro girls and boys: Littles 6&ndash;9, developmental 8&ndash;16, advanced 14+, private lessons and leagues. Boomtown Fieldhouse, Aurora, CO.">
   <meta name="theme-color" content="#0E7C86">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <title>Youth Volleyball Training by Age in Denver, Colorado | Colorado Boom</title>
@@ -16,13 +16,13 @@
   <meta name="geo.region" content="US-CO">
   <meta name="geo.placename" content="Aurora, Colorado">
   <meta property="og:title" content="Youth Volleyball Training by Age in Denver, Colorado | Colorado Boom">
-  <meta property="og:description" content="Youth volleyball training by age for Denver-metro girls and boys: Littles 6&ndash;9, developmental 8&ndash;16, advanced 14+, private lessons, open gym and leagues. Boomtown Fieldhouse, Aurora, CO.">
+  <meta property="og:description" content="Youth volleyball training by age for Denver-metro girls and boys: Littles 6&ndash;9, developmental 8&ndash;16, advanced 14+, private lessons and leagues. Boomtown Fieldhouse, Aurora, CO.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://coloradoboom.com/youth-volleyball-training.html">
   <meta property="og:image" content="https://coloradoboom.com/assets/img/programs.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Youth Volleyball Training by Age in Denver, Colorado | Colorado Boom">
-  <meta name="twitter:description" content="Youth volleyball training by age for Denver-metro girls and boys: Littles 6&ndash;9, developmental 8&ndash;16, advanced 14+, private lessons, open gym and leagues. Boomtown Fieldhouse, Aurora, CO.">
+  <meta name="twitter:description" content="Youth volleyball training by age for Denver-metro girls and boys: Littles 6&ndash;9, developmental 8&ndash;16, advanced 14+, private lessons and leagues. Boomtown Fieldhouse, Aurora, CO.">
   <meta name="twitter:image" content="https://coloradoboom.com/assets/img/programs.jpg">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://coloradoboom.com/"},{"@type":"ListItem","position":2,"name":"Programs","item":"https://coloradoboom.com/programs.html"},{"@type":"ListItem","position":3,"name":"Youth Training","item":"https://coloradoboom.com/youth-volleyball-training.html"}]}
@@ -42,7 +42,7 @@
     /* v2.41: no floating words. Day/time/price strings stay on one line, in-text links never split,
        and short lists/notes wrap evenly. Littles sits on solid teal so it reads apart from the black footer. */
     .nw{white-space:nowrap;}
-    .mship li a,.sched-note a,#open-gym .ulink,#littles li a{white-space:nowrap;}
+    .mship li a,.sched-note a,#advanced-training .ulink,#littles li a{white-space:nowrap;}
     .mship li,.lead,.lessons-note,.lesson-card li,.step p,.section-subtitle{text-wrap:pretty;}
     .bg-teal .section-subtitle,.bg-teal .prose p,.bg-teal p{color:#fff;}
     .bg-teal-d .ulink{color:#9fe3ea;}
@@ -87,9 +87,9 @@
       <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <span class="has-drop two">
-          <a href="tryouts.html" class="nav-2line" aria-haspopup="true">Open Gyms &amp;<br>Tryouts &#9662;</a>
+          <a href="tryouts.html" class="nav-2line" aria-haspopup="true">Tryouts &amp;<br>Training &#9662;</a>
           <span class="drop" role="menu">
-            <a href="tryouts.html#open-gyms" role="menuitem">Open Gyms</a>
+            <a href="youth-volleyball-training.html#advanced-training" role="menuitem">Advanced Training</a>
             <a href="tryouts.html#tryouts" role="menuitem">Tryouts</a>
           </span>
         </span>
@@ -114,7 +114,7 @@
             <a href="volleyball-camps.html#camps" role="menuitem">Camps &amp; Clinics</a>
             <a href="youth-volleyball-training.html#private-lessons" role="menuitem">Private/Group Lessons</a>
             <a href="youth-volleyball-training.html#littles" role="menuitem">Littles (Ages 6&ndash;9)</a>
-            <a href="tryouts.html#advanced-skills" role="menuitem">Advanced Skills &amp; Club Training</a>
+            <a href="youth-volleyball-training.html#advanced-training" role="menuitem">Advanced Training</a>
           </span>
         </span>
         <a href="schedule.html">Club Calendar</a>
@@ -194,14 +194,14 @@
   <!-- ===== HERO (programs split, preview) ===== -->
   <section class="subhero has-img subhero--dark" id="top">
     <span class="sub-bg" style="background-image:url('assets/img/programs.jpg');background-position:center 58%;"></span>
-    <div class="container"><h1>Youth Training by Age</h1><p>Skills training from ages 6 to 18: one membership, every Tue/Thu session. First week free.</p></div>
+    <div class="container"><h1>Youth Training by Age</h1><p>Skills training from ages 6 to 18: one membership, every session. First week free.</p></div>
   </section>
   <div class="page-jump bg-white">
     <nav class="jump-nav container" aria-label="On this page">
       <a href="#dev-training">Skills Training</a>
       <a href="#littles">Littles</a>
       <a href="#private-lessons">Private Lessons</a>
-      <a href="#open-gym">Open Gym</a>
+      <a href="#advanced-training">Advanced Training</a>
       <a href="#girls-league">Girls League</a>
       <a href="#ryl">RYL</a>
       <a href="#outdoor">Outdoor</a>
@@ -218,8 +218,8 @@
         <ul>
           <li><a href="#s-littles" style="color:#fff;border-bottom:1px solid var(--gold);"><strong>Littles: Little Spikers</strong></a>: <span class="nw">Ages 6&ndash;9</span> &middot; <span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;6:30 PM</span></li>
           <li><a href="#s-dev" style="color:#fff;border-bottom:1px solid var(--gold);"><strong>Developmental Skills &amp; Mechanics</strong></a>: <span class="nw">Ages 8&ndash;16</span> &middot; <span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;6:30 PM</span></li>
-          <li><a href="#s-adv" style="color:#fff;border-bottom:1px solid var(--gold);"><strong>Advanced Skills &amp; Mechanics (14+)</strong></a>: <span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></li>
-          <li><a href="#s-club" style="color:#fff;border-bottom:1px solid var(--gold);"><strong>Advanced Club Training</strong></a>: <span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></li>
+          <li><a href="#s-adv" style="color:#fff;border-bottom:1px solid var(--gold);"><strong>Advanced Skills &amp; Mechanics (14+)</strong></a>: <span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></li>
+          <li><a href="#s-club" style="color:#fff;border-bottom:1px solid var(--gold);"><strong>Advanced Club Training</strong></a>: <span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></li>
         </ul>
         <p class="prose">Club members get the $150 rate once the season begins in September. Cancel anytime.</p>
         <div class="cta-inline" style="margin-top:8px;"><a href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener" class="btn btn-gold">Register for Membership</a></div>
@@ -249,12 +249,12 @@
         </div>
         <div id="s-adv" style="scroll-margin-top:90px;padding:16px 0;border-bottom:1px solid rgba(0,0,0,.08);">
           <h4 style="margin:0 0 2px;">Advanced Skills &amp; Mechanics</h4>
-          <p style="margin:0 0 6px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--teal-dark);"><span class="nw">Players 14+</span> &middot; <span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></p>
+          <p style="margin:0 0 6px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--teal-dark);"><span class="nw">Players 14+</span> &middot; <span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></p>
           <p style="margin:0;">Higher-rep, position-specific technique and mechanics for committed players 14 and up. Sharpens form, footwork, and volleyball IQ for club-level competition.</p>
         </div>
         <div id="s-club" style="scroll-margin-top:90px;padding:16px 0 0;">
           <h4 style="margin:0 0 2px;">Advanced Club Training</h4>
-          <p style="margin:0 0 6px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--teal-dark);"><span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></p>
+          <p style="margin:0 0 6px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--teal-dark);"><span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></p>
           <p style="margin:0;">High-rep, competitive training for committed players preparing for the club season. The most game-like reps of the week.</p>
         </div>
       </div>
@@ -269,8 +269,8 @@
       <ul style="list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px;">
         <li style="padding:12px 14px;border:1px solid rgba(255,255,255,.25);"><strong><span class="nw">Ages 6&ndash;9</span> &middot; Littles: Little Spikers</strong><br><span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;6:30 PM</span> &middot; first volleyball, fun first, no experience needed. <a href="#s-littles" style="color:var(--gold);">Details</a></li>
         <li style="padding:12px 14px;border:1px solid rgba(255,255,255,.25);"><strong><span class="nw">Ages 8&ndash;16</span> &middot; Developmental Skills &amp; Mechanics</strong><br><span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;6:30 PM</span> &middot; passing, setting, serving and court movement. <a href="#s-dev" style="color:var(--gold);">Details</a></li>
-        <li style="padding:12px 14px;border:1px solid rgba(255,255,255,.25);"><strong><span class="nw">Ages 14+</span> &middot; Advanced Skills &amp; Mechanics</strong><br><span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span> &middot; position-specific technique for committed players. <a href="#s-adv" style="color:var(--gold);">Details</a></li>
-        <li style="padding:12px 14px;border:1px solid rgba(255,255,255,.25);"><strong>Club players &middot; Advanced Club Training</strong><br><span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span> &middot; the most game-like reps of the week. <a href="#s-club" style="color:var(--gold);">Details</a></li>
+        <li style="padding:12px 14px;border:1px solid rgba(255,255,255,.25);"><strong><span class="nw">Ages 14+</span> &middot; Advanced Skills &amp; Mechanics</strong><br><span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span> &middot; position-specific technique for committed players. <a href="#s-adv" style="color:var(--gold);">Details</a></li>
+        <li style="padding:12px 14px;border:1px solid rgba(255,255,255,.25);"><strong>Club players &middot; Advanced Club Training</strong><br><span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span> &middot; the most game-like reps of the week. <a href="#s-club" style="color:var(--gold);">Details</a></li>
       </ul>
       <p style="text-align:center;">One membership, every session: <span class="nw">$150 per month</span> for club members, <span class="nw">$295 open enrollment</span>. Cancel anytime.</p>
       <div class="cta-inline" style="text-align:center;"><a href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener" class="btn btn-gold">Register for Membership</a><a href="mailto:admin@coloradoboom.com?subject=Littles%20question" class="btn btn-outline-white" style="margin-left:10px;">Ask About Littles</a></div>
@@ -314,19 +314,19 @@
       <div class="cta-inline" style="margin-top:32px;"><a href="mailto:admin@coloradoboom.com?subject=Private%20Lesson%20Request" class="btn btn-gold">Request a Lesson</a></div>
     </div>
   </section>
-  <!-- ===== [PG-05] Open Gym — v2.51: dates are posted on the club calendar (owner, 2026-11-19); Group & Advanced Volleyball Classes run Tues/Thurs 5-7 PM; Wednesday Advanced Mechanics is for club girls only (owner 2026-12-03). Non-club players email zhu@coloradoboom.com. ===== -->
-  <section id="open-gym" data-section="PG-05" class="bg-teal-d">
+  <!-- ===== [PG-05] Advanced Training (v2.66: Open Gym removed, owner 2026-12-04; Advanced Training runs Mon-Thu 5-7 PM; old #open-gym link lands here) ===== -->
+  <section id="advanced-training" data-section="PG-05" class="bg-teal-d">
+    <span id="open-gym"></span>
     <div class="container narrow" style="text-align:center;">
-      <h2 class="section-title">Open Gym</h2>
-      <p class="section-subtitle" style="margin-bottom:18px;">Open gym dates are posted on the <a class="ulink" href="schedule.html#calendar">club calendar</a>.</p>
+      <h2 class="section-title">Advanced Training</h2>
+      <p class="section-subtitle" style="margin-bottom:18px;">Advanced volleyball training for Denver-metro players, at Boomtown Fieldhouse in Aurora.</p>
       <div class="times-callout">
-        <span class="big">Group &amp; Advanced Volleyball Classes</span>
-        <span class="sub">Every week &middot; <span class="nw">Tues / Thurs</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></span>
-        <span class="sub">Wednesday: Advanced Mechanics, <span class="nw">club girls only</span></span>
+        <span class="big">Advanced Training</span>
+        <span class="sub">Every week &middot; <span class="nw">Mon&ndash;Thu</span> &middot; <span class="nw">5:00&ndash;7:00 PM</span></span>
         <span class="sub">Boomtown Fieldhouse</span>
       </div>
-      <p class="prose">Not a club player? Interested players email <a class="ulink" href="mailto:zhu@coloradoboom.com?subject=Group%20and%20Advanced%20Volleyball%20Classes">zhu@coloradoboom.com</a>.</p>
-      <div class="cta-inline"><a href="mailto:zhu@coloradoboom.com?subject=Group%20and%20Advanced%20Volleyball%20Classes" class="btn btn-gold">Email Zhu to Join</a></div>
+      <p class="prose">Questions or not sure it fits? Email <a class="ulink" href="mailto:zhu@coloradoboom.com?subject=Advanced%20Training">zhu@coloradoboom.com</a>.</p>
+      <div class="cta-inline"><a href="mailto:zhu@coloradoboom.com?subject=Advanced%20Training" class="btn btn-gold">Email Zhu to Join</a></div>
     </div>
   </section>
   <!-- ===== [PG-02g] Girls League (Girls 14U-18U) — v1.63: moved above RYL per owner; recolored bg-teal-d for alternation ===== -->
@@ -379,7 +379,7 @@
         <div>
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="tryouts.html">Open Gyms &amp; Tryouts</a></li>
+            <li><a href="tryouts.html">Tryouts</a></li>
             <li><a href="schedule.html">Club Calendar</a></li>
             <li><a href="club.html">Club Information</a></li>
             <li><a href="girls-club.html">Girls Club</a></li>
@@ -397,7 +397,7 @@
             <li><a href="youth-volleyball-training.html#ryl">RYL: Youth League</a></li>
             <li><a href="volleyball-camps.html">Camps &amp; Clinics</a></li>
             <li><a href="youth-volleyball-training.html#littles">Littles (Ages 6&ndash;9)</a></li>
-            <li><a href="tryouts.html">Open Gym</a></li>
+            <li><a href="youth-volleyball-training.html#advanced-training">Advanced Training</a></li>
           </ul>
         </div>
       </div>
@@ -408,6 +408,6 @@
     </div>
   </footer>
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/chat.js?v=2.65" defer></script>
+  <script src="assets/js/chat.js?v=2.66" defer></script>
 </body>
 </html>

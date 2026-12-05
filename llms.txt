@@ -1,6 +1,6 @@
 # Colorado Boom Volleyball Club
 
-> Colorado Boom is a junior club volleyball program based at Boomtown Fieldhouse, 14200 E Alameda Ave, Aurora, CO 80012, in the Denver metro area. It serves the Denver metro and Colorado. It fields girls club teams (10U to 18U), sanctioned by USA Volleyball through the Rocky Mountain Region (RMR). It also runs skills training (boys ages 13 to 17 join the same sessions as the girls, same days and times), camps and open gyms for youth players.
+> Colorado Boom is a junior club volleyball program based at Boomtown Fieldhouse, 14200 E Alameda Ave, Aurora, CO 80012, in the Denver metro area. It serves the Denver metro and Colorado. It fields girls club teams (10U to 18U), sanctioned by USA Volleyball through the Rocky Mountain Region (RMR). It also runs skills training (boys ages 13 to 17 join the same sessions as the girls, same days and times), camps and Advanced Training (Monday to Thursday, 5 to 7 PM) for youth players.
 
 Practice changes, holiday breaks, tryout dates and open roster spots change often. The site pages and the club calendar are the source of truth for anything dated.
 
@@ -11,7 +11,7 @@ Practice changes, holiday breaks, tryout dates and open roster spots change ofte
 - Sanctioning: USA Volleyball (USAV) and the Rocky Mountain Region (RMR).
 - Girls club season: November to June.
 - Boys club season: September to February, with an optional June extension for national-championship teams.
-- Practice model: three days a week (Mon/Wed/Fri or Tue/Thu/Fri), 5:15 to 7:30 PM, always at one location. Open gym dates are posted on the club calendar.
+- Practice model: three days a week (Mon/Wed/Fri or Tue/Thu/Fri), 5:15 to 7:30 PM, always at one location. Advanced Training runs Monday to Thursday, 5 to 7 PM.
 - Team levels: Regional, Colorado and National. Committed travel and fees rise with the level.
 - 2026-27 girls club fees: base club fee $4,500. Totals run from $4,500 to $6,000 depending on team level and committed travel. Family travel is separate. For boys fees, contact the club.
 - RYL (Rocky Mountain Youth League): a fall league in September and October, included for rostered 14U and under club players.
@@ -22,8 +22,8 @@ Practice changes, holiday breaks, tryout dates and open roster spots change ofte
 ## Pages
 
 - [Home](https://coloradoboom.com/): overview of the club, programs, facility and contact details.
-- [Tryouts and Open Gyms](https://coloradoboom.com/tryouts.html): how to try out, open gym, and how RMR offers work.
-- [Club Calendar](https://coloradoboom.com/schedule.html): live calendar of open gyms, training sessions and tryouts.
+- [Tryouts](https://coloradoboom.com/tryouts.html): how to try out (private evaluations by appointment) and how RMR offers work.
+- [Club Calendar](https://coloradoboom.com/schedule.html): live calendar of advanced training sessions and tryouts.
 - [Club Information](https://coloradoboom.com/club.html): team levels, fees, practice schedule and age groups for 2026-27.
 - [Girls Club](https://coloradoboom.com/girls-club.html): girls program overview and season tournament schedule.
 - [Boys Club](https://coloradoboom.com/boys-club.html): boys program overview and season tournament schedule.

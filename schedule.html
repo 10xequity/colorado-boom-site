@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- BUILD v2.65 · 2026-12-03 · Build history lives in CHANGELOG.md. -->
+  <!-- BUILD v2.66 · 2026-12-04 · Build history lives in CHANGELOG.md. -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Colorado Boom Volleyball Club calendar: live schedule of open gyms, training sessions, and tryouts at Boomtown Fieldhouse, Aurora CO.">
+  <meta name="description" content="Colorado Boom Volleyball Club calendar: live schedule of advanced training sessions and tryouts at Boomtown Fieldhouse, Aurora CO.">
   <meta name="theme-color" content="#0E7C86">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <title>Club Calendar | Colorado Boom Volleyball Club</title>
@@ -16,13 +16,13 @@
   <meta name="geo.region" content="US-CO">
   <meta name="geo.placename" content="Aurora, Colorado">
   <meta property="og:title" content="Club Calendar | Colorado Boom Volleyball Club">
-  <meta property="og:description" content="Live schedule of open gyms, training sessions, and tryouts at Boomtown Fieldhouse, Aurora CO.">
+  <meta property="og:description" content="Live schedule of advanced training sessions and tryouts at Boomtown Fieldhouse, Aurora CO.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://coloradoboom.com/schedule.html">
   <meta property="og:image" content="https://coloradoboom.com/assets/img/tryouts.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Club Calendar | Colorado Boom Volleyball Club">
-  <meta name="twitter:description" content="Live schedule of open gyms, training sessions, and tryouts at Boomtown Fieldhouse, Aurora CO.">
+  <meta name="twitter:description" content="Live schedule of advanced training sessions and tryouts at Boomtown Fieldhouse, Aurora CO.">
   <meta name="twitter:image" content="https://coloradoboom.com/assets/img/tryouts.jpg">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://coloradoboom.com/"},{"@type":"ListItem","position":2,"name":"Club Calendar","item":"https://coloradoboom.com/schedule.html"}]}
@@ -63,7 +63,7 @@
   [SCH-01] GymDesk live schedule widget (skeleton + fallback)
   [SCH-02] Crawlable text schedule (weekly sessions + tryouts)
   [SCH-03] Event JSON-LD removed v2.51 (the open-gym series ended 2026-10-30;
-           open gym dates now live on the calendar).
+           open gyms discontinued v2.66, owner 2026-12-04).
   [FT] shared footer
   ==============================================================
 -->
@@ -78,9 +78,9 @@
       <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <span class="has-drop two">
-          <a href="tryouts.html" class="nav-2line" aria-haspopup="true">Open Gyms &amp;<br>Tryouts &#9662;</a>
+          <a href="tryouts.html" class="nav-2line" aria-haspopup="true">Tryouts &amp;<br>Training &#9662;</a>
           <span class="drop" role="menu">
-            <a href="tryouts.html#open-gyms" role="menuitem">Open Gyms</a>
+            <a href="youth-volleyball-training.html#advanced-training" role="menuitem">Advanced Training</a>
             <a href="tryouts.html#tryouts" role="menuitem">Tryouts</a>
           </span>
         </span>
@@ -105,7 +105,7 @@
             <a href="volleyball-camps.html#camps" role="menuitem">Camps &amp; Clinics</a>
             <a href="youth-volleyball-training.html#private-lessons" role="menuitem">Private/Group Lessons</a>
             <a href="youth-volleyball-training.html#littles" role="menuitem">Littles (Ages 6&ndash;9)</a>
-            <a href="tryouts.html#advanced-skills" role="menuitem">Advanced Skills &amp; Club Training</a>
+            <a href="youth-volleyball-training.html#advanced-training" role="menuitem">Advanced Training</a>
           </span>
         </span>
         <a href="schedule.html" aria-current="page">Club Calendar</a>
@@ -187,7 +187,7 @@
   <!-- ===== [SCH-HERO] ===== -->
   <section class="subhero subhero--dark has-img" data-section="SCH-HERO">
     <span class="sub-bg" style="background-image:url('assets/img/camps.jpg');background-position:center 55%;" role="img" aria-label="Colorado Boom players training at Boomtown Fieldhouse"></span>
-    <div class="container"><h1>Club Calendar</h1><p>Open gyms, training, and tryouts at Boomtown Fieldhouse: live and always current</p></div>
+    <div class="container"><h1>Club Calendar</h1><p>Advanced training and tryouts at Boomtown Fieldhouse: live and always current</p></div>
   </section>
 
   <!-- ===== [SCH-01] LIVE SCHEDULE (GymDesk widget) ===== -->
@@ -226,10 +226,9 @@
       <div class="tbl-wrap"><table class="sched">
         <thead><tr><th>Program</th><th>Days</th><th>Time</th><th>Sign Up</th></tr></thead>
         <tbody>
-          <tr><td>Open Gym, ages 10+, any club ($20/session)</td><td colspan="2">Dates posted on the <a class="ulink" href="#calendar">calendar above</a></td><td><a class="ulink" href="https://forms.gle/5wyRdqmmUxUdhkK4A" target="_blank" rel="noopener">Register for Open Gym</a></td></tr>
           <tr><td>Group Training &amp; Developmental, ages 8&ndash;16</td><td>Tues / Thurs</td><td>5:00&ndash;6:30 PM</td><td><a class="ulink" href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener">Sign Up for Youth Training</a></td></tr>
-          <tr><td>14+ Advanced Skills &amp; Mechanics</td><td>Tues / Thurs</td><td>5:00&ndash;7:00 PM</td><td><a class="ulink" href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener">Sign Up for Youth Training</a></td></tr>
-          <tr><td>Advanced Club Training</td><td>Tues / Thurs</td><td>5:00&ndash;7:00 PM</td><td><a class="ulink" href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener">Try a Free Week</a></td></tr>
+          <tr><td>Advanced Training (14+ Advanced Skills &amp; Mechanics)</td><td>Mon&ndash;Thu</td><td>5:00&ndash;7:00 PM</td><td><a class="ulink" href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener">Sign Up for Youth Training</a></td></tr>
+          <tr><td>Advanced Club Training</td><td>Mon&ndash;Thu</td><td>5:00&ndash;7:00 PM</td><td><a class="ulink" href="https://forms.gle/yvnstZ89psTTLmux7" target="_blank" rel="noopener">Try a Free Week</a></td></tr>
         </tbody>
       </table></div>
       <h3 style="text-align:center;margin:34px 0 12px;">2026 Tryouts</h3>
@@ -266,7 +265,7 @@
         <div>
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="tryouts.html">Open Gyms &amp; Tryouts</a></li>
+            <li><a href="tryouts.html">Tryouts</a></li>
             <li><a href="schedule.html">Club Calendar</a></li>
             <li><a href="club.html">Club Information</a></li>
             <li><a href="girls-club.html">Girls Club</a></li>
@@ -284,7 +283,7 @@
             <li><a href="youth-volleyball-training.html#ryl">RYL: Youth League</a></li>
             <li><a href="volleyball-camps.html">Camps &amp; Clinics</a></li>
             <li><a href="youth-volleyball-training.html#littles">Littles (Ages 6&ndash;9)</a></li>
-            <li><a href="tryouts.html">Open Gym</a></li>
+            <li><a href="youth-volleyball-training.html#advanced-training">Advanced Training</a></li>
           </ul>
         </div>
       </div>
@@ -309,6 +308,6 @@
   })();
   </script>
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/chat.js?v=2.65" defer></script>
+  <script src="assets/js/chat.js?v=2.66" defer></script>
 </body>
 </html>

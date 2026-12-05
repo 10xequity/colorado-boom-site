@@ -10,6 +10,18 @@ reconstruct later.
 
 ---
 
+## v2.66 — 2026-12-04 · Open Gym removed; Advanced Training Mon–Thu 5–7 PM
+every page (nav + footer), tryouts.html, youth-volleyball-training.html, programs.html, fees-schedule.html, schedule.html, index.html, club.html, girls-club.html, boys-club.html, legal.html, assets/js/chat.js, llms.txt, EDITING_GUIDE.md, scripts/gen_v7.js (mock header text only)
+
+- Owner decision (2026-12-04): no more Open Gym. The only offering is Advanced Training, Monday–Thursday, 5:00–7:00 PM.
+- Nav: "Open Gyms & Tryouts" is now "Tryouts & Training"; its dropdown is Advanced Training + Tryouts. The Club dropdown's "Advanced Skills & Club Training" link now reads "Advanced Training". Footer links updated to match.
+- tryouts.html: Open Gym section and the black "Open Gym Is Still Open to All" band removed; one Advanced Training section replaces them. Old #open-gyms, #open-gym-tryouts and #advanced-skills anchors still land on it. Tryouts stay private evaluations by email.
+- youth-volleyball-training.html: PG-05 is now Advanced Training (old #open-gym anchor kept). Advanced Skills & Mechanics 14+ and Advanced Club Training times changed from Tue/Thu to Mon–Thu 5–7 PM. Wednesday club-girls-only session dropped (it is now inside Mon–Thu).
+- fees-schedule.html / schedule.html: open-gym rows and the $20/session price removed; advanced rows now Mon–Thu 5–7.
+- No Advanced Training price was invented; the existing membership prices were left as they were.
+- chat.js: "Open gym" answer replaced by an Advanced Training answer (people who type "open gym" are told it is no longer offered). Cache-bust ?v=2.66.
+- Not changed: Littles and Developmental (Tue/Thu 5–6:30), lessons, camps, leagues. The live GymDesk calendar on schedule.html is external; check it for leftover open-gym events.
+
 ## v2.65 — 2026-12-03 · Programs split into topic pages
 programs.html (now a hub), new youth-volleyball-training.html, volleyball-camps.html, fees-schedule.html; links on all pages, chat.js, llms.txt, sitemap.xml
 

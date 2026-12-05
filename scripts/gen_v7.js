@@ -1037,7 +1037,7 @@ if (require.main === module) {
 </head>
 <body>
   <div class="demo-bar"><a class="dback" href="index.html">&larr; All demos</a><span class="dname">Demo 7 of 7 &middot; Trading Cards</span><span class="dlinks">${VN.map(([k]) => `<a href="${k}.html"${k === 'v7' ? ' aria-current="page"' : ''}>${k.slice(1)}</a>`).join('')}</span></div>
-<header class="site-head"><div class="wrap"><a href="${SITE}" target="_blank" rel="noopener"><img src="img/logo.png" alt="Colorado Boom Volleyball Club" width="372" height="240"></a><nav><span>Home</span><span>Open Gyms &amp; Tryouts</span><span>Club Info</span><span>Volleyball Programs</span><span>Club Calendar</span><span class="cur">Staff</span><span>Resources</span><span>Contact</span></nav></div></header>
+<header class="site-head"><div class="wrap"><a href="${SITE}" target="_blank" rel="noopener"><img src="img/logo.png" alt="Colorado Boom Volleyball Club" width="372" height="240"></a><nav><span>Home</span><span>Tryouts &amp; Training</span><span>Club Info</span><span>Volleyball Programs</span><span>Club Calendar</span><span class="cur">Staff</span><span>Resources</span><span>Contact</span></nav></div></header>
 <div id="tc">
 ${r.hero}
 ${r.bands}
