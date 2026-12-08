@@ -1,7 +1,7 @@
 # Colorado Boom Volleyball Club — Website
 
-**Version** 2.0 · **Updated** 2026-08-17 · **Status** Live
-**Supersedes** README v1 (page count, branch name, and Instagram details were stale)
+**Version** 2.1 · **Updated** 2026-12-08 · **Status** Live
+**Supersedes** README v2.0 (page count, "current content" notes and open-gym details were stale)
 
 Static site — plain HTML/CSS/JS, no build step — served by **GitHub Pages** from this repo
 at **coloradoboom.com**, behind Cloudflare.
@@ -12,6 +12,8 @@ How to make a change without breaking something: **`EDITING_GUIDE.md`**.
 ---
 
 ## Read this first (things that have cost real time)
+
+**Always `git pull` first.** Work on `Main` from an up-to-date checkout; an old copy means editing outdated files.
 
 **The live site is this repo — not Wix.** The owner's Wix account holds several older sites
 also called "Colorado Boom." They are abandoned drafts. If someone says "update the Colorado
@@ -44,16 +46,18 @@ original.
 
 ## Files
 
-**12 pages** — `index.html`, `tryouts.html`, `schedule.html`, `club.html`, `girls-club.html`,
-`boys-club.html`, `programs.html`, `coaching-staff.html`, `parent-resources.html`,
-`volleyball-rules.html`, `volleyball-positions.html`, `legal.html`
+**18 public pages** (all in `sitemap.xml`) plus `404.html` — `index.html`, `tryouts.html`, `schedule.html`,
+`club.html`, `girls-club.html`, `boys-club.html`, `teams.html`, `ryl-teams.html`, `programs.html`,
+`youth-volleyball-training.html`, `volleyball-camps.html`, `fees-schedule.html`, `coaching-staff.html`,
+`join-our-staff.html`, `parent-resources.html`, `volleyball-rules.html`, `volleyball-positions.html`,
+`legal.html`
 
 | Path | What it is |
 |---|---|
 | `assets/css/styles.css` | All styling. Brand colors are `:root` variables at the top. |
 | `assets/js/main.js` | Nav, scroll reveal, FAQ accordion, back-to-top, analytics hook. |
 | `assets/img/` | Image library — see `IMAGES.md`. |
-| `robots.txt`, `sitemap.xml` | SEO. Sitemap lists all 12 pages. |
+| `robots.txt`, `sitemap.xml` | SEO. Sitemap lists all 18 public pages. |
 | `CNAME` | Custom domain (`coloradoboom.com`). |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is. **Keep this dotfile.** |
 
@@ -74,24 +78,19 @@ git add -A && git commit -m "what changed" && git push origin Main
 
 **For any change touching more than one or two files**, read `EDITING_GUIDE.md` first. The
 shared header, banners, and footer are copy-pasted into every page, so a "small" wording
-change is usually a 12-file edit.
+change is usually an edit to many files (about 18 pages).
 
 ---
 
-## Current content state (as of 2026-08-17)
+## Current content state (as of 2026-12-08)
 
-- **Open evaluations**, Girls 10U–14U: Mon Aug 17 & Wed Aug 19, 5:30–7:00 PM. No price shown
-  on the site by owner request; the registration form collects it.
-- **Official tryouts**, Girls 10U–14U Club & RYL: Fri Aug 21 4:30–6:30 PM · Sat Aug 22
-  10:00–11:30 AM · Mon Aug 24 and Mon Aug 31 5:30–7:00 PM.
-- **Girls 15U–18U**: ongoing tryouts at open gym, no fixed dates. 17s and 18s need middles and
-  pin hitters; Regional 15s and 16s have room for hitters and middles.
-- **RMR offers** release 9:00 PM Thu Aug 20; evaluated players first.
-- **Open gym**: Mon/Wed/Fri 5:30–7:00 PM through August. **September dates are not yet set** —
-  the site says they will be released later, so this needs updating once known.
-- **Boys**: sections exist but promise no dates. Keep them generic until told otherwise.
-- **Nike Camp**: "Dates TBD." Flyers are kept but labeled as past, since the artwork has
-  July 2026 printed in the image.
+The live build is **v2.66** (2026-12-04); `CHANGELOG.md` is the source for what changed and why.
+The dated tryout and open-gym notes that used to be listed here (August 2026) were out of date
+and have been removed. For current dates, fees and schedules, read the pages themselves and
+`CHANGELOG.md`.
+
+- **Open gym was removed in v2.66** (owner decision 2026-12-04). The only training offering is
+  **Advanced Training, Monday–Thursday, 5:00–7:00 PM**.
 - **Financial aid**: RMR replaced its Shinkara need-based grant with a work-study program for
   2026–27. Copy reflects that; do not publish the old Shinkara PDF.
 

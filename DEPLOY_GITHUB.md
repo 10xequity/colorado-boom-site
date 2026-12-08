@@ -21,9 +21,10 @@ Everything lives at the repo **root** (not inside a `cobo-site/` subfolder):
 ```
 index.html              <- home page (must stay named index.html, at the root)
 tryouts.html  schedule.html  club.html  girls-club.html  boys-club.html
-programs.html  coaching-staff.html  parent-resources.html
-volleyball-rules.html  volleyball-positions.html  legal.html
-                        <- 12 pages total
+teams.html  ryl-teams.html  programs.html  youth-volleyball-training.html
+volleyball-camps.html  fees-schedule.html  coaching-staff.html  join-our-staff.html
+parent-resources.html  volleyball-rules.html  volleyball-positions.html  legal.html
+                        <- 18 public pages total (plus 404.html and store/)
 .nojekyll               <- tells GitHub "don't run Jekyll" (keep this file)
 robots.txt   sitemap.xml   CNAME
 assets/
@@ -72,7 +73,7 @@ git push
 
 ## Status of the old pre-launch checklist
 - **noindex:** removed — the site is indexable. (Nothing to do.)
-- **robots.txt / sitemap.xml:** present at the root; sitemap lists all 12 pages including
+- **robots.txt / sitemap.xml:** present at the root; sitemap lists all 18 public pages including
   `legal.html`. Still TODO (off-page): verify Google Search Console (a placeholder `<meta>`
   tag sits commented out in `index.html` awaiting a real token), then submit the sitemap
   there and in Bing Webmaster Tools.

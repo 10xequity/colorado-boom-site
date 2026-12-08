@@ -1,6 +1,8 @@
 # Handoff — Colorado Boom website
 
-**Updated** 2026-09-21 · **Live build** v1.93 · **Status** Active
+> **Superseded (2026-12-08).** This 2026-09-21 handoff is out of date (it describes build v1.93 and 14 pages; the site now has 18 public pages). Start from `README.md`, then `CHANGELOG.md` (newest first). Always `git pull` first.
+
+**Updated** 2026-12-08 · **Live build** v2.66 (see `CHANGELOG.md`) · **Status** Superseded: partly out of date
 **Supersedes** the 2026-08-24 handoff (v1.67)
 
 A practical handoff so anyone can pick up the Colorado Boom site. Read this first, then
