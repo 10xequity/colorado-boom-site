@@ -10,6 +10,16 @@ reconstruct later.
 
 ---
 
+## v2.69 — 2026-12-08 · Roster updates, jersey numbers, "Holiday Break"
+
+teams.html, plus the break banner on every page.
+
+- Added players: 14 Colorado Janci (Mackenzie Babcock, Madelyn Albrecht), 15 Colorado Jae (Kaliyah Datuin), 16 Colorado Brian (Grace Runingen, Oromia Furi), 17 Colorado Will (Aaliyah Trevizo). Removed: Sara Zwald (14 Colorado Rob), Layla Rodriguez (15 Regional Adam). Player counts updated.
+- Jersey numbers now show as the gold corner badge on each tile. Teams where every player has a number no longer show "Jersey numbers will be posted once assigned."; teams with gaps keep that line.
+- Left unnumbered because the last name was ambiguous or spelled differently from the site: see the hand-over report (James x2 on 12 Makayla, Johnson x2 on 15 Tara, Leibl/Liebl, Flynn, Aviles on 15 Jae, Wolff/Wolf, Okunade/Okunande, Crilly/Crily, Hutchens/Hutches, Montanaro/Montanero, Treviso/Trevizo).
+- "Christmas Break" renamed "Holiday Break" in the rolling banner and the index.html schedule row (17 pages). chat.js keyword list left as is so "christmas" searches still work.
+- ryl-teams.html still lists Sara Zwald on its own 14 Colorado team; not changed (separate RYL roster).
+
 ## v2.66 — 2026-12-04 · Open Gym removed; Advanced Training Mon–Thu 5–7 PM
 every page (nav + footer), tryouts.html, youth-volleyball-training.html, programs.html, fees-schedule.html, schedule.html, index.html, club.html, girls-club.html, boys-club.html, legal.html, assets/js/chat.js, llms.txt, EDITING_GUIDE.md, scripts/gen_v7.js (mock header text only)
 
