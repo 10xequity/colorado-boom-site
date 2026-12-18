@@ -30,7 +30,7 @@ const A = {
 };
 const POS = {
   'Makayla Clemons': 'Right Side', 'Zhu': 'Outside', 'Megan Daugherty': 'DS', 'Matt Jueng': 'Outside', 'Tara Tucker': 'Libero', 'Alicia Hall': 'Setter',
-  'Kimberly Krise': 'Outside', 'Rudy Garcia': 'Outside', 'Rob Oschner': 'Right Side', 'Janci Ige': 'Libero', 'Dax Martin': 'Right Side',
+  'Kimberly Krise': 'Outside', 'Rudy Garcia': 'Outside', 'Rob Ochsner': 'Right Side', 'Janci Ige': 'Libero', 'Dax Martin': 'Right Side',
   'Adam Ray': 'Middle', 'Sidney Reese': 'Right Side', 'Hanfei Li': 'Setter', 'Brian Peterson': 'Trainer', 'Jae Spain': 'Middle', 'Claire Kwok': 'Outside',
   'Damon Sichler': 'Setter', 'Randy Vang': 'Libero', 'Will Ly': 'Libero', 'Kyn Van': 'Right Side', 'Jawn Suzuki': 'Libero', 'Brian Xu': 'Middle',
   'Jamison Crowley': 'Trainer', 'Lena Cox': 'Trainer',
@@ -101,7 +101,7 @@ const GUESTS = GUEST_DEFS.map(d => {
 const HPB = { Fighter: [75, 85], Fire: [65, 75], Psychic: [75, 85], Rock: [55, 65], Grass: [90, 100], Wind: [85, 95], Water: [75, 85], Shiny: [105, 120], Lightning: [80, 90] };
 // per-card tuning from the balance simulator (balance-sim.js writes it); hp / pow deltas in multiples of 5
 let PHOTO_PAL = {}; try { PHOTO_PAL = JSON.parse(fs.readFileSync(__dirname + '/photo-palette.json', 'utf8')); } catch (e) { PHOTO_PAL = {}; }
-const PERSONAL = { 'Damon Sichler': 'Tara', 'Tara Tucker': 'Bad Teammates', 'Will Ly': 'Bad Footwear', 'Matt Jueng': 'Bad Korean Food', 'Zhu': 'Early Mornings', 'Alicia Hall': 'HR', 'Rob Oschner': 'Overhead Press', 'Sidney Reese': 'Seafood', 'Brian Peterson': 'Gas Prices' };
+const PERSONAL = { 'Damon Sichler': 'Tara', 'Tara Tucker': 'Bad Teammates', 'Will Ly': 'Bad Footwear', 'Matt Jueng': 'Bad Korean Food', 'Zhu': 'Early Mornings', 'Alicia Hall': 'HR', 'Rob Ochsner': 'Overhead Press', 'Sidney Reese': 'Seafood', 'Brian Peterson': 'Gas Prices' };
 const WPOOL = ['Serve Receive', 'Not Calling Timeout', 'Line Judges', 'Net Violations', '6 AM Practice', 'Tournament Parking', 'Cold Gyms', 'Rotation Errors', 'Bad Refs', 'Shanked Passes', 'Libero Tracking Sheets', 'Hotel Breakfast', 'Ball Carts With One Bad Wheel', 'Day Three of a Qualifier'];
 const FLAVOR = {
   Fighter: ['Six rotations, zero fear. Swings away on every out-of-system ball.', 'Terminates in transition. Loves a high ball and a tight block.', 'Back-row attack cleared. Pipe is always on.',
@@ -153,7 +153,7 @@ const BANDS = [
     { age: '13 / 16', teams: ['13 Colorado - Zhu', '16 Colorado - Zhu'], people: [mk('Zhu', 'Head Coach', '13 & 16 Colorado'), mk('Megan Daugherty', 'Assistant Coach', '13 Colorado'), mk('Matt Jueng', 'Assistant Coach', '16 Colorado', { label: 'Matthew Jeung' })] },
     { age: '14 / 15', teams: ['14 National - Tara', '15 National - Tara'], people: [mk('Tara Tucker', 'Head Coach', '14 & 15 National'), mk('Alicia Hall', 'Assistant Coach', '14 & 15 National')] },
     { age: '14', teams: ['14 Colorado - Kimberlyn'], people: [mk('Kimberly Krise', 'Head Coach', '14 Colorado', { label: 'Kimberlyn Krise' }), mk('Rudy Garcia', 'Assistant Coach', '14 Colorado')] },
-    { age: '14', teams: ['14 Colorado - Rob'], people: [mk('Rob Oschner', 'Head Coach', '14 Colorado')] },
+    { age: '14', teams: ['14 Colorado - Rob'], people: [mk('Rob Ochsner', 'Head Coach', '14 Colorado')] },
     { age: '14', teams: ['14 Colorado - Janci'], people: [mk('Janci Ige', 'Head Coach', '14 Colorado'), mk('Dax Martin', 'Assistant Coach', '14 Colorado')] },
   ] },
   { id: 'b2', title: '15U – 16U', bg: 'teal', groups: [
