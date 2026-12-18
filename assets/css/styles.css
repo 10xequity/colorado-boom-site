@@ -709,3 +709,12 @@ p,li,dd,figcaption,blockquote{text-wrap:pretty;}
     .cb-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
     @media(max-width:480px){.cb-chat{right:16px;left:16px;width:auto;bottom:80px;height:calc(100vh - 110px);} .cb-chat-btn{right:16px;bottom:16px;}}
     @media print{.cb-chat-btn,.cb-chat{display:none!important;}}
+
+/* S5 Why Boom photo: fade rotation (first photo shows with no JS) */
+.why-photo.rotator{position:relative;overflow:hidden;background:#111;}
+.why-photo.rotator .wr-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;opacity:0;transition:opacity 1s ease;}
+.why-photo.rotator .wr-slide.is-active{opacity:1;}
+.why-photo.rotator .wr-toggle{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.65);color:#fff;font:700 16px/1 sans-serif;cursor:pointer;display:none;align-items:center;justify-content:center;}
+.why-photo.rotator.wr-ready .wr-toggle{display:flex;}
+.why-photo.rotator .wr-toggle:focus-visible{outline:3px solid #ffd600;outline-offset:2px;}
+@media (prefers-reduced-motion:reduce){.why-photo.rotator .wr-slide{transition:none;}}

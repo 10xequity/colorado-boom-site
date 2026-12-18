@@ -368,7 +368,12 @@
             <li>Drop-in play included for all club members (when available)</li>
           </ul>
         </div>
-        <div class="why-photo portrait reveal" style="background-image:url('assets/img/why-boom.jpg');background-position:center bottom;" role="img" aria-label="Colorado Boom player jumping to hit at a tournament"></div>
+        <div class="why-photo portrait rotator reveal" id="whyRotator" role="group" aria-roledescription="carousel" aria-label="Colorado Boom players in action">
+          <img class="wr-slide is-active" src="assets/img/why-boom-a.jpg" width="900" height="1164" alt="Colorado Boom player in a ready stance at a tournament">
+          <img class="wr-slide" src="assets/img/why-boom-b.jpg" width="900" height="1164" alt="Colorado Boom player jumping to hit at the net" loading="lazy" aria-hidden="true">
+          <img class="wr-slide" src="assets/img/why-boom-c.jpg" width="900" height="1164" alt="Colorado Boom player jumping to serve" loading="lazy" aria-hidden="true">
+          <button type="button" class="wr-toggle" aria-label="Pause photo rotation">&#10074;&#10074;</button>
+        </div>
       </div>
     </div>
   </section>
@@ -615,5 +620,29 @@
 
   <script src="assets/js/main.js"></script>
   <script src="assets/js/chat.js?v=2.66" defer></script>
+<script>
+(function(){
+  var box=document.getElementById('whyRotator');if(!box)return;
+  var slides=box.querySelectorAll('.wr-slide'),btn=box.querySelector('.wr-toggle'),i=0,timer=null,userPaused=false,hover=false;
+  if(slides.length<2||!btn)return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  box.classList.add('wr-ready');
+  function show(n){slides[i].classList.remove('is-active');slides[i].setAttribute('aria-hidden','true');i=n;slides[i].classList.add('is-active');slides[i].removeAttribute('aria-hidden');}
+  function next(){show((i+1)%slides.length);}
+  function stop(){if(timer){clearInterval(timer);timer=null;}}
+  function start(){stop();if(!userPaused&&!hover&&!reduce)timer=setInterval(next,5000);}
+  function setBtn(){btn.innerHTML=userPaused?'&#9654;':'&#10074;&#10074;';btn.setAttribute('aria-label',userPaused?'Play photo rotation':'Pause photo rotation');}
+  if(reduce)userPaused=true;
+  setBtn();
+  btn.addEventListener('click',function(){userPaused=!userPaused;setBtn();start();});
+  box.addEventListener('mouseenter',function(){hover=true;stop();});
+  box.addEventListener('mouseleave',function(){hover=false;start();});
+  box.addEventListener('focusin',function(){hover=true;stop();});
+  box.addEventListener('focusout',function(){hover=false;start();});
+  box.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){next();}else if(e.key==='ArrowLeft'){show((i-1+slides.length)%slides.length);}});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
+  start();
+})();
+</script>
 </body>
 </html>
