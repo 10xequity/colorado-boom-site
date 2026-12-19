@@ -91,6 +91,13 @@
     /* [TM-02a] season-start callout: gold frame, white text on the dark teal band */
     [data-section="TM-02"] .times-callout{margin:0 auto 26px;}
     [data-section="TM-02"] .times-callout .big{color:#fff;}
+    /* [TM-02b] S27 intro row (v2.89, preview): standing uniform photo beside the season callout */
+    .tm-intro{display:flex;align-items:center;justify-content:center;gap:32px;margin:0 auto 26px;max-width:820px;}
+    .tm-intro-fig{flex:0 0 auto;width:230px;height:auto;border-radius:var(--radius);box-shadow:0 8px 22px rgba(0,0,0,.28);}
+    .tm-intro-txt{flex:1 1 auto;min-width:0;text-align:center;}
+    .tm-intro .times-callout{margin:0 auto 18px;}
+    .tm-intro .section-subtitle{margin:0 !important;}
+    @media(max-width:600px){.tm-intro{flex-direction:column;gap:18px;}.tm-intro-fig{width:100%;max-width:240px;}}
     /* [TM] roster tiles (v1.82): 4-up like the staff page's coach grid, stepping down with
        the viewport. Each tile carries name + position; when jersey numbers arrive, add
        <span class="pnum">12</span> as the FIRST child of a tile and the gold corner badge
@@ -275,8 +282,13 @@
   <section id="teams" data-section="TM-02" class="bg-teal-d">
     <div class="container">
       <!-- [TM-02a] season start callout (owner, 2026-08-31) -->
-      <div class="times-callout"><span class="big">Season 2026-27</span></div>
-      <p class="section-subtitle" style="margin-bottom:26px;">Tap a team to see its coaches, roster, practice times, and schedule.</p>
+      <div class="tm-intro">
+        <img class="tm-intro-fig" width="600" height="900" src="assets/img/uniform-27.webp" alt="Colorado Boom player in the black and teal Adidas team uniform, looking to the side" title="Colorado Boom Adidas uniform" loading="lazy">
+        <div class="tm-intro-txt">
+          <div class="times-callout"><span class="big">Season 2026-27</span></div>
+          <p class="section-subtitle">Tap a team to see its coaches, roster, practice times, and schedule.</p>
+        </div>
+      </div>
       <details class="team" id="t12-colorado">
         <summary>
           <span class="team-head">
