@@ -718,3 +718,6 @@ p,li,dd,figcaption,blockquote{text-wrap:pretty;}
 .why-photo.rotator.wr-ready .wr-toggle{display:flex;}
 .why-photo.rotator .wr-toggle:focus-visible{outline:3px solid #ffd600;outline-offset:2px;}
 @media (prefers-reduced-motion:reduce){.why-photo.rotator .wr-slide{transition:none;}}
+
+/* v2.91 (preview): phone tables wrap instead of scrolling sideways, so every column shows without swiping */
+@media(max-width:600px){table.sched{min-width:0;table-layout:auto;}.sched th,.sched td{padding:9px 6px;font-size:13px;word-break:normal;overflow-wrap:break-word;hyphens:auto;}.sched th{font-size:11px;letter-spacing:.03em;}.sched td a.ulink{display:inline-block;}}
