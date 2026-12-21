@@ -39,6 +39,8 @@
     .gd-members a{color:#F7D54A;font-weight:700;text-decoration:underline;text-underline-offset:2px;}
     .gd-frame{position:relative;min-height:640px;background:linear-gradient(180deg,#181818,#0c0c0c);border:1px solid rgba(229,184,0,.35);
       border-radius:var(--radius);box-shadow:0 10px 30px rgba(0,0,0,.5);padding:12px;}
+    .gymdesk-schedule iframe{display:block;width:100%!important;max-width:100%;border:0;}
+    @media(max-width:700px){.gd-frame{min-height:0;padding:8px;}.gymdesk-schedule iframe{min-height:620px!important;}}
     .gd-skeleton{position:absolute;inset:12px;display:flex;flex-direction:column;gap:14px;opacity:1;transition:opacity .2s ease-out;pointer-events:none;}
     .gd-skeleton .bar{height:18px;border-radius:4px;background:linear-gradient(90deg,#242424 25%,#303030 37%,#242424 63%);background-size:400% 100%;animation:gd-shimmer 1.4s ease infinite;}
     .gd-skeleton .bar.head{height:34px;width:45%;}
@@ -188,7 +190,7 @@
 
   <!-- ===== [SCH-HERO] ===== -->
   <section class="subhero subhero--dark has-img" data-section="SCH-HERO">
-    <span class="sub-bg" style="background-image:url('assets/img/hero-schedule.jpg');background-position:62% center;" role="img" aria-label="Colorado Boom players training at Boomtown Fieldhouse"></span>
+    <span class="sub-bg" style="background-image:url('assets/img/hero-schedule.jpg?v=3.01');background-position:center 38%;" role="img" aria-label="Colorado Boom Volleyball Club players and coaches in a team huddle in front of the Colorado Boom wall banner at a Denver-area tournament"></span>
     <div class="container"><h1>Club Calendar</h1><p>Advanced training and tryouts at Boomtown Fieldhouse: live and always current</p></div>
   </section>
 
